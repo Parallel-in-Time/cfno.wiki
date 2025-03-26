@@ -2,7 +2,7 @@
 The main idea was to build a Fourier Neural Operator based model that would approximate 
 
 $$
-u(t+\Delta t) = ML\left(u(t)\right)
+u(t+\Delta t) \simeq ML\left(u(t)\right)
 $$
 
 where $u(t)$ represent the input field (velocity, buoyancy, pressure) at a given time on the full 2D grid, and $u(t+\Delta t)$ is the output field after a given time-step $\Delta t$, chosen to be fixed for one given model.
