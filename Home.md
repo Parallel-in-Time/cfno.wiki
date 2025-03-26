@@ -1,1 +1,3 @@
 Welcome to the cfno wiki!
+
+Please have a look at our [Lessons Learned](./Lessons-Learned.md) main page ...
