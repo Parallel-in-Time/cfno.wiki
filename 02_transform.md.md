@@ -36,6 +36,6 @@ It is interesting also to look at the absolute error for buoyancy for the CFNO (
 
 ![grafik](https://github.com/user-attachments/assets/f79b5931-fe50-439e-8376-59af65c38c6b)
 
-note that those seems very similar and are quite small. This suggests that even if we are not doing a proper convolution when using the FNO (due to the Fourier transform applied on the non uniform z direction), the FNO still manage to "correct" the grid non uniformity and still produce an acceptable solution after training.
+Note that the errors are very similar and quite small. This suggests that even if we are not doing a proper convolution when using the classical FNO (due to the Fourier transform applied on the non uniform z direction), it still manages to "correct" the grid non uniformity and produces an acceptable solution after training.
 
-This motivates at the end to keep the classical FNO design, as it produce a more efficient ML model in terms of training and inference computation time.
+This motivates at the end to keep the classical FNO design, as it produces a more efficient ML model in terms of training and inference computation time.
