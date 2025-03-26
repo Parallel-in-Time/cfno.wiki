@@ -4,7 +4,7 @@
 
 One important aspect of the 2D RBC problem is that in the vertical direction, the mesh is not uniform nor periodic because of the walls in the top and bottom. Although, this does not prevent to use spectral discretization methods in space : a Chebyshev grid distribution is used in the vertical direction, such that we get a finer representation of the field near the wall, and can still represent it in spectral space through a Discrete Cosinus Transform, that is based on FFT.
 
-Hence we proposed the following Neural Operator design, that replace the Fourier Transform in the vertical direction by a DCT, as this is the transformation used by the spectral discretization during simulation. Since the DCT produce a real output, we can do it first, and then apply a RFFT transform in the Fourier Layer. The CFNO layer defined that way represent then a proper convolution layer considering our grid that doesn't have a uniform grid point distribution in the vertical direction.
+Hence we proposed the following Neural Operator design, that replaces the Fourier Transform in the vertical direction by a DCT, as this is the transformation used by the spectral discretization during simulation. Since the DCT produces a real output, we can do it first, and then apply a RFFT transform in the Fourier Layer. The CFNO layer defined that way represent then a proper convolution layer considering our grid that doesn't have a uniform grid point distribution in the vertical direction.
 
 Below is a graph summarizing the new design :
 
@@ -30,7 +30,7 @@ Then, looking at prediction errors :
 | p   | 1.5e-05 | 1.5e-05 |
 | avg | 4.5e-05 | 4.0e-05 |
 
-we can see that both model produce similar accuracy, the FNO being slightly more accurate since the loss was able to converge faster and the CFNO could have benefit for more training (not done here as the 60000 required already a lot of computation time).
+we can see that both model produce similar accuracy, the FNO being slightly more accurate since the loss was able to converge faster and the CFNO could have benefit for more training (not done here as the 60000 epochs required already a lot of computation time).
 
 It is interesting also to look at the absolute error for buoyancy for the CFNO (left) and the FNO (right) :
 
