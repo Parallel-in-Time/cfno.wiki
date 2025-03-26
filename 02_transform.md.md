@@ -1,4 +1,4 @@
-# Transformation seems to no matter, as long as it's global
+# Transformation seems to not matter, as long as it's global
 
 ## Base idea
 
