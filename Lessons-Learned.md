@@ -2,10 +2,12 @@
 The main idea was to build a Fourier Neural Operator based model that would approximate 
 
 $$
-u(t+\Delta t) \simeq ML\left(u(t)\right)
+U(t+\Delta t) \simeq ML\left(U(t)\right)
 $$
 
-where $u(t)$ represent the input field (velocity, buoyancy, pressure) at a given time on the full 2D grid, and $u(t+\Delta t)$ is the output field after a given time-step $\Delta t$, chosen to be fixed for one given model.
+where $U(t)$ represent the input field (velocity, buoyancy, pressure) at a given time on the full 2D grid, and $U(t+\Delta t)$ is the output field after a given time-step $\Delta t$, chosen to be fixed for one given model. 
+
+The model is supposed to be used in combination of Spectral Deferred Corrections (SDC) to predict an initial guess at several time point within a time-step, corrected later by the SDC iterations to produce an accurate solution.
 
 _Here is a summary of some of the main lessons learned while trying to build such ML models ..._
 
